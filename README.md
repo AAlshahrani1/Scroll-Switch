@@ -4,6 +4,9 @@
 
 > Windows only.
 
+<img width="800" height="464" alt="image" src="https://github.com/user-attachments/assets/1f4428c1-5348-42fb-860e-a59f050644a9" />
+
+
 ## How it works
 
 Scroll Switch installs a low-level Windows mouse hook. While you hold the right button, wheel movements are translated into `Alt+Tab` / `Alt+Shift+Tab`, so the normal window-switcher overlay appears and steps through your windows. Releasing the right button confirms the selection. If you press and release the right button **without** scrolling, you get your normal right-click menu as usual.
