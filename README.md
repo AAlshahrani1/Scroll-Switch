@@ -4,7 +4,7 @@
 
 > Windows only.
 
-<img width="800" height="464" alt="image" src="https://github.com/user-attachments/assets/1f4428c1-5348-42fb-860e-a59f050644a9" />
+<img width="800" height="464" alt="scroll switch" src="https://github.com/user-attachments/assets/7a6dfe04-6fb2-4c3d-a9ed-459f16246327" />
 
 
 ## How it works
